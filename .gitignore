@@ -1,0 +1,5 @@
+# local helper folders: never published
+.claude/
+.netlify/
+.vercel/
+.DS_Store
